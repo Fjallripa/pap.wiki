@@ -116,7 +116,7 @@ Aktuell lassen sich die Features in 5 Bereiche aufteilen:
 Dieses Paket ist noch kein allgemeinzugängliches Python-Paket, deshalb muss es manuell von GitHub (https://github.com/Fjallripa/pap) heruntergeladen werden (nur der Ordner `pap` ist notwendig).  
 
 Wenn du es direkt benutzen willst, kannst du es in den gleichen Ordner wie dein Jupyter-Notebook bzw. Python-Skript speichern.  
-Wenn du aber nicht für jede neue Datei den `pap`-Ordner dorthin kopieren willst, damit `import pap` klappt, dann gibt es für Jupyter-Notebook-Benutzer eine detaillierte Anleitung unter ![Installationshilfe](Installationsanleitung.md). Skript- und Interpreter-Benutzer können ihren Dateipfad für `pap` PYTHONPATH hinzufügen (wie, kann leicht gegoogelt werden).
+Wenn du aber nicht für jede neue Datei den `pap`-Ordner dorthin kopieren willst, damit `import pap` klappt, dann gibt es für Jupyter-Notebook-Benutzer eine detaillierte Anleitung unter [Installationsanleitung](https://github.com/Fjallripa/pap/wiki/Installationsanleitung). Skript- und Interpreter-Benutzer können ihren Dateipfad für `pap` PYTHONPATH hinzufügen (wie, kann leicht gegoogelt werden).
 
 Danach sollte `pap` problemlos zu benutzen sein:
 ```
