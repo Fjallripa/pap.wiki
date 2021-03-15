@@ -18,10 +18,10 @@ Die drei Input-Argumente kann man sich von der `pap.odr_fit`-Funktion mithilfe d
 ```python
 >>> parameter, parameter_fehler, chi_test_liste = pap.odr_fit(... Argumente ..., output_chi_liste = True)
 
-... Geprintetes Ergebnis vom ODR-Fit ...
+#... Geprintetes Ergebnis vom ODR-Fit ...
 
 
->>> pap.chi_quadrat_ord(*chi_test_liste)
+>>> pap.chi_quadrat_odr(*chi_test_liste)
 ```
 ```
 Ergebnisse des χ^2-Tests:
