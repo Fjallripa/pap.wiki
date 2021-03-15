@@ -6,7 +6,7 @@
     * Auch bei anderen?
 * Signifikanz-Niveau von "4.0" auf "3.0" ändern.
     * Wie sind genau die Regeln?
-* Siehe auch ![Rundung DIN1333](github.com/Fjallripa/pap.wiki/Projekt/Rundung_DIN1333.pdf)
+* Siehe auch [Rundung DIN1333](https://github.com/Fjallripa/pap/wiki/Projekt/Rundung_DIN1333.pdf)
     
 ### Nachkommastellen-Berechnung verbessern
 * `_nachkommastellen()` bzw. `_erste_ziffer()` verbessern, sodass "4.0"-Randfall nicht mehr vorkommt (siehe Tests von vergleichstabelle()).
