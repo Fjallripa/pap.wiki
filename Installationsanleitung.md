@@ -17,6 +17,7 @@ import sys
 sys.path.append('HOME/pap-paket')
 ```  
 Ändere den Dateipfad im Code zu welchem Ordner auch immer du das Paket gespeichert hast und beachte, dass Windows für Dateipfade `\` statt `/`benutzt. Setze für `HOME` den entsprechenden Dateipfad deines Betriebssystems ein (siehe "Home-Verzeichnis" unten).
+
 2. Bewege die Date in den Ordner `HOME/.ipython/profile_default/startup`. Möglicherweise musst du dafür dein Dateienprogramm dazu bringen versteckte Ordner und Dateien anzuzeigen (einfach nachgoogeln wie).
 
 
