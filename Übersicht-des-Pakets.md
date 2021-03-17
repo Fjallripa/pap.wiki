@@ -118,7 +118,7 @@ Aktuell lassen sich die Features in 5 Bereiche aufteilen:
 
 
 
-## Installieren des Pakets
+## [Installieren des Pakets](https://github.com/Fjallripa/pap/wiki/Installationsanleitung)
 Dieses Paket ist noch kein allgemeinzugängliches Python-Paket, deshalb muss es manuell von GitHub (https://github.com/Fjallripa/pap) heruntergeladen werden (nur der Ordner `pap` ist notwendig).  
 
 Wenn du es direkt benutzen willst, kannst du es in den gleichen Ordner wie dein Jupyter-Notebook bzw. Python-Skript speichern.  
