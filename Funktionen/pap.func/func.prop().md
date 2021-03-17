@@ -1,6 +1,6 @@
-# `func.()`
+# `func.prob()`
 
-**`pap.func.`**
+**`pap.func.prop(x, a)`**
 
 Proportionale Funktion:  
 *`f(x) = ax`*
