@@ -1,4 +1,4 @@
-# `_listen_transponiere()`
+# `_listen_transponieren()`
 
 **`pap._listen_transponieren(listen_matrix)`**
 
