@@ -142,7 +142,7 @@ Rüchhardt        Argon | 1.409 ± 0.023 | 1.6480 ± 0.0005 | -0.239 ± 0.023 | 
 ### Berechnung und Rundung
 #### Die Vergleichswerte werden wie folgt berechnet:
 * *abweichung_abs        = wert_ex - wert_theo*
-* *abweichung_abs_fehler = np.sqrt(wert_ex_fehler**2 + wert_theo_fehler**2)*
+* *abweichung_abs_fehler = np.sqrt(wert_ex_fehler^2 + wert_theo_fehler^2)*
 * *abweichung_rel        = abweichung_abs / wert_theo*
 * *abweichung_sig        = abweichung_abs / abweichung_abs_fehler*
 * Bei einem "div-by-0"-Fall wird der entsprechende Vergleichswert mit `'-'` ersetzt.
