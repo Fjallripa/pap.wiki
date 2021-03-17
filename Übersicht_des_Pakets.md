@@ -25,7 +25,7 @@ Aktuell lassen sich die Features in 5 Bereiche aufteilen:
 
 ### Übersicht der Bereiche
 #### Fehlerrechnung:
-* `pap.summen_fehler()` und `pap.produkt_fehler()`
+* [`pap.summen_fehler()`](https://github.com/Fjallripa/pap/wiki/summen_fehler()) und `pap.produkt_fehler()`
     vereinfachen einem die gauß'sche Fehlerfortpflanzung.  
     Zur Berechnung muss man nur die benötigten Werte und Fehler einsetzen.
         
