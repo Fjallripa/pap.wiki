@@ -1,4 +1,4 @@
-# `mittel()``
+# `mittel()`
 
 **`pap.mittel(*args, **kwargs)`**
 
