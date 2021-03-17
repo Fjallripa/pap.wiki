@@ -64,7 +64,7 @@ Printet einen wissenschaftlichen Vergleich von fehlerbehafteten experimentellen 
 ```
   Literaturvergleich Fallbeschleunigung
   
-          Einheit    m/s^2                         
+   Einheit    m/s^2                         
    ------------------------   --------------
    Wert       experimentell    3.45  ± 0.10 
               theoretisch      3.690 ± 0.005
