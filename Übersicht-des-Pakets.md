@@ -110,10 +110,10 @@ Aktuell lassen sich die Features in 5 Bereiche aufteilen:
 (mehr Infos in der [Modulübersicht](https://github.com/Fjallripa/pap/wiki/Modul-pap.func) von `pap.func`)
 * [`pap.func.konst()`](https://github.com/Fjallripa/pap/wiki/func.konst())   - Konstante Funktion
 * [`pap.func.prop() `](https://github.com/Fjallripa/pap/wiki/func.prop())   - Proportionale Funktion
-* [`pap.func.lin() `](https://github.com/Fjallripa/pap/wiki/func.lin()) ` `- Lineare Funktion
+* [`pap.func.lin()  `](https://github.com/Fjallripa/pap/wiki/func.lin()) ` `- Lineare Funktion
 * [`pap.func.quad() `](https://github.com/Fjallripa/pap/wiki/func.quad())   - Quadratische Funktion
 * [`pap.func.poly() `](https://github.com/Fjallripa/pap/wiki/func.poly())   - allgemeines Polynom
-* [`pap.func.exp() `](https://github.com/Fjallripa/pap/wiki/func.exp()) ` `- Exponentialfunktion
+* [`pap.func.exp()  `](https://github.com/Fjallripa/pap/wiki/func.exp()) ` `- Exponentialfunktion
 * [`pap.func.gauss()`](https://github.com/Fjallripa/pap/wiki/func.gauss())   - Gaußverteilung
 
 
