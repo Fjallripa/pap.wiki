@@ -5,11 +5,11 @@
 Printet einen wissenschaftlichen Vergleich von fehlerbehafteten experimentellen und theoretischen Werten in Tabellenform.  
 
 * Berechnet und angezeigt werden zusätzlich absolute und relative sowie sigma-Abweichungen. 
-* Die Werte sind zur besseren Vergleichbarkeit in ±-Darstellung, nach Komma und Exponent ausgerichten als auch gerundet entsprechend der Größe ihrer Fehler (siehe "Berechnung und Rundung").
+* Die Werte sind zur besseren Vergleichbarkeit in ±-Darstellung, nach Komma und Exponent ausgerichten als auch gerundet entsprechend der Größe ihrer Fehler (siehe *Berechnung und Rundung*).
 * Die Vergleiche können sowohl nebeneinander als `'blöcke'` dargestellt werden als auch untereinander als `'liste'`.
 * Einheit sowie Überschriften der einzelnen Vergleiche (`größen`) können auch angegeben werden.
 * Randfälle sowie "div-by-0"-Probleme und fehlende Werte (`None`) werden automatisch hantiert.
-* Ein Überblick der Darstellungsoptionen ist in "Beispiele" zu finden.
+* Ein Überblick der Darstellungsoptionen ist in *Beispiele* zu finden.
 
 
 
