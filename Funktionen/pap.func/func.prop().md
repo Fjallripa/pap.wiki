@@ -1,4 +1,4 @@
-# `func.prob()`
+# `func.prop()`
 
 **`pap.func.prop(x, a)`**
 
