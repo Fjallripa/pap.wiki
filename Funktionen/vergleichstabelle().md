@@ -59,7 +59,7 @@ Printet einen wissenschaftlichen Vergleich von fehlerbehafteten experimentellen 
 ```python
 >>> titel = 'Literaturvergleich Fallbeschleunigung'
 >>> werte = arr([9.634, 0.274, 9.810, 5e-4])
->>> vergleichstabelle(werte, titel, einheit = 'm/s^2')
+>>> pap.vergleichstabelle(werte, titel, einheit = 'm/s^2')
 ```
 ```
   Literaturvergleich Fallbeschleunigung
@@ -78,7 +78,7 @@ Printet einen wissenschaftlichen Vergleich von fehlerbehafteten experimentellen 
 ```python
 >>> werte  = np.array([[3.446, 0.00204], [0.105, 0.00045], [3.69, 0], [5e-3, 0]])
 >>> größen = ['Boden', 'Orbit']
->>> vergleichstabelle(werte, titel, einheit = 'm/s^2', größen = größen, beschreibung = 'knapp')
+>>> pap.vergleichstabelle(werte, titel, einheit = 'm/s^2', größen = größen, beschreibung = 'knapp')
 ```
 ```
 Literaturvergleich Fallbeschleunigung
@@ -102,7 +102,7 @@ Abw. abs   -0.24  ± 0.11    0.0020 ± 0.0004
                        [0.031, 5.408, 10381.949, 0.285, 8239403.217,    None], 
                        [0.012, 0.094,    93.911, 0.033,    3495.384,    None]])
 >>> größen = ['Ort A', 'Ort B', 'Ort C', 'Ort D', 'Ort E', 'Ort F (neu)']
->>> vergleichstabelle(werte, titel, einheit = 'µS/h', ausrichtung = 'liste', größen = größen)
+>>> pap.vergleichstabelle(werte, titel, einheit = 'µS/h', ausrichtung = 'liste', größen = größen)
 ``` 
 ```
 Erneute Messungen der Strahlenexposition
@@ -125,7 +125,7 @@ Ort F (neu) |  345       ±    18     |                         |               
 >>> werte  = arr([[1.2515, 1.3855, 1.4089], [0.0239, 0.0156, 0.0227], 
                     [1.4000, 1.4000, 1.6480], [0.0010, 0.0010, 0.0005]])
 >>> größen = ['Adiabatenkoeffizient', 'Clément-Desormes Luft', 'Rüchhardt        Luft', 'Rüchhardt        Argon']
->>> vergleichstabelle(werte, titel, größen = größen, ausrichtung = 'liste', beschreibung = 'knapp')
+>>> pap.vergleichstabelle(werte, titel, größen = größen, ausrichtung = 'liste', beschreibung = 'knapp')
 ```
 ```
 Vergleich der Viskositäten nach Stokes bzw. Hagen-Poiseuille
