@@ -67,7 +67,7 @@ Aktuell lassen sich die Features in 5 Bereiche aufteilen:
     >>> titel  = 'Literaturvergleich Fallbeschleunigung'
     >>> werte  = np.array([[3.446, 0.00204], [0.105, 0.00045], [3.69, 0], [5e-3, 0]])
     >>> größen = ['Boden', 'Orbit']
-    >>> vergleichstabelle(werte, titel, einheit = 'm/s^2', größen = größen, 
+    >>> pap.vergleichstabelle(werte, titel, einheit = 'm/s^2', größen = größen, 
                           beschreibung = 'knapp')
     ```
     ```
