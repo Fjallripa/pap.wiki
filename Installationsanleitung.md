@@ -13,10 +13,10 @@ Schreibt man ein eigenes Paket mit Python-Funktionen wie hier `pap`, dann muss m
 
 
 ## Benutzen mit `pap`-Ordner an nur einem Ort
-Will man aber nicht neben jedem Notebook Kopien des Pakets rumfliegen haben, sondern nur an einer Stelle (zB. im Ordner `/HOME/pap-paket`), dann kann man ins Notebook folgenden Code schreiben (mit gewünschtem Dateipfad): 
+Will man aber nicht neben jedem Notebook Kopien des Pakets rumfliegen haben, sondern nur an einer Stelle (zB. im Ordner `/HOME/Ordner-über-dem-pap-Ordner`), dann kann man ins Notebook folgenden Code schreiben (mit gewünschtem Dateipfad): 
 ```
 import sys
-sys.path.append('HOME/pap-paket')
+sys.path.append('HOME/Ordner-über-dem-pap-Ordner')
 ``` 
 Er sorgt dafür, dass Jupyter auch im gewünschten Dateipfad nach Python-Paketen sucht. 
 
@@ -41,7 +41,7 @@ Der hier präsentierte Weg sorgt dafür, dass Jupyter auch standardmäßig im ge
 Erstelle eine `own_pythonpath.py` Textdatei (Name egal) mit folgendem Code drin:  
 ```
 import sys
-sys.path.append('HOME/pap-paket')
+sys.path.append('HOME/Ordner-über-dem-pap-Ordner')
 ```  
 Ändere den Dateipfad im Code zu welchem Ordner auch immer du das Paket gespeichert hast und beachte, dass Windows für Dateipfade `\` statt `/`benutzt. Setze für `HOME` den entsprechenden Dateipfad deines Betriebssystems ein (siehe "Home-Verzeichnis" unten).
 
