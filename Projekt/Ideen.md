@@ -9,7 +9,7 @@ Optional:
 
 ## Neue Funktionen
 * `pap.produkt_fehler()` könnte nur relative fehler erzeugen, bzw. eine neue funktion `pap.gauss_fehler()` könnte nur die quadratische addition übernehmen.
-* Eine Wrapper-Funktion `pap.table()` für tabulate könnte die Darstellung von fehlerbehafteten Werten in Tabellenformat mithilfe der Tools aus `pap.vergleichstabelle()` verbessern.
+* Eine Wrapper-Funktion `pap.tabelle()` für tabulate könnte die Darstellung von fehlerbehafteten Werten in Tabellenformat mithilfe der Tools aus `pap.vergleichstabelle()` verbessern.
 
 
 ## Bug Fixes/Tweaks
