@@ -1,5 +1,5 @@
 ## `pap` veröffentlichen
-* auf [pypi.org](https://pypi.org) als `paptools
+* auf [pypi.org](https://pypi.org) als `paptools`
 * In allen Funktionen auf robuste Werte-Eingabe achten.
 
 Optional:
@@ -7,7 +7,7 @@ Optional:
 * Pint-Kompatibilität?
 
 
-## neue Funktionen
+## Neue Funktionen
 * `pap.produkt_fehler()` könnte nur relative fehler erzeugen, bzw. eine neue funktion `pap.gauss_fehler()` könnte nur die quadratische addition übernehmen.
 * Eine Wrapper-Funktion `pap.table()` für tabulate könnte die Darstellung von fehlerbehafteten Werten in Tabellenformat mithilfe der Tools aus `pap.vergleichstabelle()` verbessern.
 
