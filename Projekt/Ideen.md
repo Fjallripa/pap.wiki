@@ -1,5 +1,5 @@
 ## `pap` veröffentlichen
-* auf [pypi.org](pypi.org) als `paptools
+* auf [pypi.org](https://pypi.org) als `paptools
 * In allen Funktionen auf robuste Werte-Eingabe achten.
 
 Optional:
