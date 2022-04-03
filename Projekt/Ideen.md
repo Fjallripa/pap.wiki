@@ -50,6 +50,26 @@ Optional:
     * `'exp'`   - wie ex-Wert gerundet
     * `int`     - Präzision (Anzahl signifikante Stellen)  angeben
     * Motivation: Ist der theo-Wert eine exakte Konstante mit 0 Fehler, dann wird er nach aktuellen Regeln auf nur eine Nachkommastelle gerundet.
-* `einheit` auch als Liste möglich
-    * `einheit` dann Teil von den  Überschriften-Strings: `'Größe [E]'`
-* `faktor` auch als Liste möglich
+* Optional? (Motivation zweifelhaft)
+    * `einheit` auch als Liste möglich
+        * `einheit` dann Teil von den  Überschriften-Strings: `'Größe [E]'`
+    * `faktor` auch als Liste möglich
+
+
+
+## Englisch-sprachig
+* Paket englisch-sprachig machen und auf pypi veröffentlichen.
+* Version 2.0 (nicht rückwärts-kompatibel)
+
+
+## Bug fixes
+* `pap.summen_fehler()` und `pap.produkt_fehler()` brauchen robustere Werte-Eingabe
+  * Am besten mit `np.array()` bedingung und fehlernachricht wenn nicht
+* `pap.resultat()` soll gescheiter bei großen Integer zahlen runden und diese auch besser darstellen können (wissenschaftliche notation)
+
+ 
+
+## Tweaks und neue Funktionen
+* `pap.produkt_fehler()` könnte nur relative fehler erzeugen, bzw. eine neue funktion `pap.gauss_fehler()` könnte nur die quadratische addition übernehmen.
+* `pap.resultat()` kann statt "+/-" "±" benutzen
+* Ein wrapper-funktion `pap.table()` für tabulate könnte die darstellung von fehlerbehafteten Werten in Tabellenformat mithilfe der Tools aus `pap.vergleichstabelle()` verbessern.
